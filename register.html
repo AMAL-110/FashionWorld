@@ -1,0 +1,55 @@
+
+<!--register.html-->
+<!DOCTYPE html>
+<html lang="en">
+<head>
+<meta charset="UTF-8" />
+<meta name="viewport" content="width=device-width, initial-scale=1.0" />
+<title>Fashion Feedback</title>
+<link rel="stylesheet" href="style.css" />
+</head>
+<body>
+  <nav>
+<a href="index.html">Home</a>
+<a href="era1.html">Victorian & 1920s</a>
+<a href="era2.html">1960s to Today</a>
+<a href="register.html" class="active">Feedback</a>
+</nav>
+<header>
+<h1>Give Your Feedback</h1>
+<p class="fashion-text">Tell us your favorite fashion era and why!</p>
+</header>
+
+<main>
+<section class="content-section">
+<form id="registration-form" >
+<label for="fullName">Full Name</label>
+<input type="text" id="fullName" name="fullName"  />
+
+<label for="era">Favorite Era</label>
+<select id="era" name="era" >
+<option value="">-- Select Era --</option>
+<option value="Victorian">Victorian</option>
+<option value="1920s">1920s</option>
+<option value="1960s">1960s</option>
+<option value="2000s">2000s</option>
+
+</select>
+
+<label for="reason">Why do you like this era?</label>
+<textarea id="reason" name="reason" rows="4" ></textarea>
+
+<button type="submit" class="btn">Submit Feedback</button>
+
+<p id="registration-status" class="status"></p> 
+</form>
+</section>
+</main>
+
+<footer>
+&copy; 2025 Fashion Through the Ages
+</footer>
+
+<script src="app.js"></script>
+</body>
+</html>
